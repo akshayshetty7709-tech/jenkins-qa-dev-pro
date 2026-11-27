@@ -1,0 +1,65 @@
+10:36:07  Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar[90m (192 kB at 49 kB/s)[0m
+10:36:07  [[1;34mINFO[m] No sources to compile
+10:36:07  [[1;34mINFO[m] 
+10:36:07  [[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mselenium-practice[0;1m ---[m
+10:36:07  [[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
+10:36:07  [[1;34mINFO[m] 
+10:36:07  [[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mselenium-practice[0;1m ---[m
+10:36:07  [[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+10:36:07  [[1;34mINFO[m] Compiling 2 source files with javac [debug release 17] to target/test-classes
+10:36:08  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+10:36:08  [[1;34mINFO[m] [1;31mBUILD FAILURE[m
+10:36:08  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+10:36:08  [[1;34mINFO[m] Total time:  02:16 min
+10:36:08  [[1;34mINFO[m] Finished at: 2026-11-27T10:36:08+05:30
+10:36:08  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+10:36:08  [[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m on project [36mselenium-practice[m: [1;31mFatal error compiling[m: error: release version 17 not supported -> [1m[Help 1][m
+10:36:08  [[1;31mERROR[m] 
+10:36:08  [[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+10:36:08  [[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+10:36:08  [[1;31mERROR[m] 
+10:36:08  [[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+10:36:08  [[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Check Allure Results)
+Stage "Check Allure Results" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Generate Allure HTML Report)
+Stage "Generate Allure HTML Report" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Publish Allure HTML Report)
+Stage "Publish Allure HTML Report" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Prepare Allure Email Attachment)
+Stage "Prepare Allure Email Attachment" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] archiveArtifacts
+10:36:10  Archiving artifacts
+[Pipeline] emailext
+10:36:11  Sending email to: akshay.kiaq@gmail.com
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+ERROR: script returned exit code 1
+Finished: FAILURE
