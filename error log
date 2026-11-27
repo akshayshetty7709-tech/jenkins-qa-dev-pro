@@ -1,40 +1,57 @@
-10:55:15  + mvn clean test -DbaseUrl=https://www.saucedemo.com -Dheadless=true
-10:55:16  WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-10:55:16  WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/usr/share/maven/lib/guava.jar)
-10:55:16  WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
-10:55:16  WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-10:55:19  [[1;34mINFO[m] Scanning for projects...
-10:55:19  [[1;34mINFO[m] 
-10:55:19  [[1;34mINFO[m] [1m-------------------< [0;36mcom.practice:selenium-practice[0;1m >-------------------[m
-10:55:19  [[1;34mINFO[m] [1mBuilding selenium-practice 1.0-SNAPSHOT[m
-10:55:19  [[1;34mINFO[m]   from pom.xml
-10:55:19  [[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
-10:55:20  [[1;34mINFO[m] 
-10:55:20  [[1;34mINFO[m] [1m--- [0;32mclean:3.2.0:clean[m [1m(default-clean)[m @ [36mselenium-practice[0;1m ---[m
-10:55:20  [[1;34mINFO[m] Deleting /var/lib/jenkins/workspace/Dev-QA-PIPELINE/target
-10:55:20  [[1;34mINFO[m] 
-10:55:20  [[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mselenium-practice[0;1m ---[m
-10:55:20  [[1;34mINFO[m] skip non existing resourceDirectory /var/lib/jenkins/workspace/Dev-QA-PIPELINE/src/main/resources
-10:55:20  [[1;34mINFO[m] 
-10:55:20  [[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:compile[m [1m(default-compile)[m @ [36mselenium-practice[0;1m ---[m
-10:55:20  [[1;34mINFO[m] No sources to compile
-10:55:20  [[1;34mINFO[m] 
-10:55:20  [[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mselenium-practice[0;1m ---[m
-10:55:21  [[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
-10:55:21  [[1;34mINFO[m] 
-10:55:21  [[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mselenium-practice[0;1m ---[m
-10:55:21  [[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
-10:55:21  [[1;34mINFO[m] Compiling 2 source files with javac [debug release 17] to target/test-classes
-10:55:21  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-10:55:21  [[1;34mINFO[m] [1;31mBUILD FAILURE[m
-10:55:21  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-10:55:21  [[1;34mINFO[m] Total time:  2.568 s
-10:55:21  [[1;34mINFO[m] Finished at: 2026-11-27T10:55:21+05:30
-10:55:21  [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-10:55:21  [[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m on project [36mselenium-practice[m: [1;31mFatal error compiling[m: error: release version 17 not supported -> [1m[Help 1][m
-10:55:21  [[1;31mERROR[m] 
-10:55:21  [[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
-10:55:21  [[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
-10:55:21  [[1;31mERROR[m] 
-10:55:21  [[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
-10:55:21  [[1;31mERROR[m] [1m[Help 1][m 
+12:11:37  Sending mail from default account using System Admin e-mail address
+12:11:37  messageContentType = text/html; charset=UTF-8
+12:11:37  Adding recipients from project recipient list
+12:11:37  Analyzing: akshay.kiaq@gmail.com
+12:11:37  Looking for: akshay.kiaq@gmail.com
+12:11:37  	starting at: 0
+12:11:37  	firstFoundIdx: 0
+12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
+12:11:37  	=> found type: 0
+12:11:37  Analyzing: akshay.kiaq@gmail.com
+12:11:37  Looking for: akshay.kiaq@gmail.com
+12:11:37  	starting at: 0
+12:11:37  	firstFoundIdx: 0
+12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
+12:11:37  	=> found type: 0
+12:11:37  Analyzing: akshay.kiaq@gmail.com
+12:11:37  Looking for: akshay.kiaq@gmail.com
+12:11:37  	starting at: 0
+12:11:37  	firstFoundIdx: 0
+12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
+12:11:37  	=> found type: 0
+12:11:37  Adding recipients from trigger recipient list
+12:11:37  Successfully created MimeMessage
+12:11:37  Sending email to: akshay.kiaq@gmail.com
+12:11:37  DEBUG: getProvider() returning jakarta.mail.Provider[TRANSPORT,smtp,org.eclipse.angus.mail.smtp.SMTPTransport,Oracle]
+12:11:37  DEBUG SMTP: need username and password for authentication
+12:11:37  DEBUG SMTP: protocolConnect returning false, host=smtp.gmail.com, user=jenkins, password=<null>
+12:11:37  DEBUG SMTP: useEhlo true, useAuth true
+12:11:37  DEBUG SMTP: trying to connect to host "smtp.gmail.com", port 465, isSSL false
+12:11:37  220 smtp.gmail.com ESMTP 98e67ed59e1d1-3b40578dca0sm39686419a91.2 - gsmtp
+12:11:37  DEBUG SMTP: connected to host "smtp.gmail.com", port: 465
+12:11:37  EHLO kiaq-lap-130
+12:11:38  250-smtp.gmail.com at your service, [202.83.48.73]
+12:11:38  250-SIZE 35882577
+12:11:38  250-8BITMIME
+12:11:38  250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+12:11:38  250-ENHANCEDSTATUSCODES
+12:11:38  250-PIPELINING
+12:11:38  250-CHUNKING
+12:11:38  250-SMTPUTF8
+12:11:38  250 LIMITS MAILMAX=1000 RCPTMAX=100
+12:11:38  DEBUG SMTP: Found extension "SIZE", arg "35882577"
+12:11:38  DEBUG SMTP: Found extension "8BITMIME", arg ""
+12:11:38  DEBUG SMTP: Found extension "AUTH", arg "LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH"
+12:11:38  DEBUG SMTP: Found extension "ENHANCEDSTATUSCODES", arg ""
+12:11:38  DEBUG SMTP: Found extension "PIPELINING", arg ""
+12:11:38  DEBUG SMTP: Found extension "CHUNKING", arg ""
+12:11:38  DEBUG SMTP: Found extension "SMTPUTF8", arg ""
+12:11:38  DEBUG SMTP: Found extension "LIMITS", arg "MAILMAX=1000 RCPTMAX=100"
+12:11:38  DEBUG SMTP: protocolConnect login, host=smtp.gmail.com, user=akshay.kiaq@gmail.com, password=<non-null>
+12:11:38  DEBUG SMTP: Attempt to authenticate using mechanisms: LOGIN PLAIN DIGEST-MD5 NTLM XOAUTH2 
+12:11:38  DEBUG SMTP: Using mechanism LOGIN
+12:11:38  DEBUG SMTP: AUTH LOGIN command trace suppressed
+12:11:39  DEBUG SMTP: AUTH LOGIN failed
+12:11:39  AuthenticationFailedException message: 535-5.7.8 Username and Password not accepted. For more information, go to
+12:11:39  535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b40578dca0sm39686419a91.2 - gsmtp
+12:11:39  
