@@ -1,57 +1,49 @@
-12:11:37  Sending mail from default account using System Admin e-mail address
-12:11:37  messageContentType = text/html; charset=UTF-8
-12:11:37  Adding recipients from project recipient list
-12:11:37  Analyzing: akshay.kiaq@gmail.com
-12:11:37  Looking for: akshay.kiaq@gmail.com
-12:11:37  	starting at: 0
-12:11:37  	firstFoundIdx: 0
-12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
-12:11:37  	=> found type: 0
-12:11:37  Analyzing: akshay.kiaq@gmail.com
-12:11:37  Looking for: akshay.kiaq@gmail.com
-12:11:37  	starting at: 0
-12:11:37  	firstFoundIdx: 0
-12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
-12:11:37  	=> found type: 0
-12:11:37  Analyzing: akshay.kiaq@gmail.com
-12:11:37  Looking for: akshay.kiaq@gmail.com
-12:11:37  	starting at: 0
-12:11:37  	firstFoundIdx: 0
-12:11:37  	firstFoundIdx-substring: akshay.kiaq@gmail.com
-12:11:37  	=> found type: 0
-12:11:37  Adding recipients from trigger recipient list
-12:11:37  Successfully created MimeMessage
-12:11:37  Sending email to: akshay.kiaq@gmail.com
-12:11:37  DEBUG: getProvider() returning jakarta.mail.Provider[TRANSPORT,smtp,org.eclipse.angus.mail.smtp.SMTPTransport,Oracle]
-12:11:37  DEBUG SMTP: need username and password for authentication
-12:11:37  DEBUG SMTP: protocolConnect returning false, host=smtp.gmail.com, user=jenkins, password=<null>
-12:11:37  DEBUG SMTP: useEhlo true, useAuth true
-12:11:37  DEBUG SMTP: trying to connect to host "smtp.gmail.com", port 465, isSSL false
-12:11:37  220 smtp.gmail.com ESMTP 98e67ed59e1d1-3b40578dca0sm39686419a91.2 - gsmtp
-12:11:37  DEBUG SMTP: connected to host "smtp.gmail.com", port: 465
-12:11:37  EHLO kiaq-lap-130
-12:11:38  250-smtp.gmail.com at your service, [202.83.48.73]
-12:11:38  250-SIZE 35882577
-12:11:38  250-8BITMIME
-12:11:38  250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
-12:11:38  250-ENHANCEDSTATUSCODES
-12:11:38  250-PIPELINING
-12:11:38  250-CHUNKING
-12:11:38  250-SMTPUTF8
-12:11:38  250 LIMITS MAILMAX=1000 RCPTMAX=100
-12:11:38  DEBUG SMTP: Found extension "SIZE", arg "35882577"
-12:11:38  DEBUG SMTP: Found extension "8BITMIME", arg ""
-12:11:38  DEBUG SMTP: Found extension "AUTH", arg "LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH"
-12:11:38  DEBUG SMTP: Found extension "ENHANCEDSTATUSCODES", arg ""
-12:11:38  DEBUG SMTP: Found extension "PIPELINING", arg ""
-12:11:38  DEBUG SMTP: Found extension "CHUNKING", arg ""
-12:11:38  DEBUG SMTP: Found extension "SMTPUTF8", arg ""
-12:11:38  DEBUG SMTP: Found extension "LIMITS", arg "MAILMAX=1000 RCPTMAX=100"
-12:11:38  DEBUG SMTP: protocolConnect login, host=smtp.gmail.com, user=akshay.kiaq@gmail.com, password=<non-null>
-12:11:38  DEBUG SMTP: Attempt to authenticate using mechanisms: LOGIN PLAIN DIGEST-MD5 NTLM XOAUTH2 
-12:11:38  DEBUG SMTP: Using mechanism LOGIN
-12:11:38  DEBUG SMTP: AUTH LOGIN command trace suppressed
-12:11:39  DEBUG SMTP: AUTH LOGIN failed
-12:11:39  AuthenticationFailedException message: 535-5.7.8 Username and Password not accepted. For more information, go to
-12:11:39  535 5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3b40578dca0sm39686419a91.2 - gsmtp
-12:11:39  
+-----=_Part_4_1277895065.1795762513928--
+12:25:23  .
+12:25:29  552-5.7.0 This message was blocked because its content presents a potential
+12:25:29  552-5.7.0 security issue. To review our message content and attachment content
+12:25:29  552-5.7.0 guidelines, go to
+12:25:29  552 5.7.0  https://support.google.com/mail/?p=BlockedMessage 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+12:25:29  DEBUG SMTP: got response code 552, with response: 552-5.7.0 This message was blocked because its content presents a potential
+12:25:29  552-5.7.0 security issue. To review our message content and attachment content
+12:25:29  552-5.7.0 guidelines, go to
+12:25:29  552 5.7.0  https://support.google.com/mail/?p=BlockedMessage 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+12:25:29  
+12:25:29  RSET
+12:25:30  250 2.1.5 Flushed 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+12:25:30  DEBUG SMTP: MessagingException while sending, THROW: 
+12:25:30  org.eclipse.angus.mail.smtp.SMTPSendFailedException: 552-5.7.0 This message was blocked because its content presents a potential
+12:25:30  552-5.7.0 security issue. To review our message content and attachment content
+12:25:30  552-5.7.0 guidelines, go to
+12:25:30  552 5.7.0  https://support.google.com/mail/?p=BlockedMessage 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+12:25:30  
+12:25:30  	at PluginClassLoader for jakarta-mail-api//org.eclipse.angus.mail.smtp.SMTPTransport.issueSendCommand(SMTPTransport.java:2407)
+12:25:30  	at PluginClassLoader for jakarta-mail-api//org.eclipse.angus.mail.smtp.SMTPTransport.finishData(SMTPTransport.java:2128)
+12:25:30  	at PluginClassLoader for jakarta-mail-api//org.eclipse.angus.mail.smtp.SMTPTransport.sendMessage(SMTPTransport.java:1306)
+12:25:30  	at PluginClassLoader for email-ext//hudson.plugins.emailext.ExtendedEmailPublisher.sendMail(ExtendedEmailPublisher.java:614)
+12:25:30  	at PluginClassLoader for email-ext//hudson.plugins.emailext.EmailExtStep$EmailExtStepExecution.run(EmailExtStep.java:266)
+12:25:30  	at PluginClassLoader for email-ext//hudson.plugins.emailext.EmailExtStep$EmailExtStepExecution.run(EmailExtStep.java:195)
+12:25:30  	at PluginClassLoader for workflow-step-api//org.jenkinsci.plugins.workflow.steps.SynchronousNonBlockingStepExecution.lambda$start$0(SynchronousNonBlockingStepExecution.java:49)
+12:25:30  	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+12:25:30  	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12:25:30  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+12:25:30  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+12:25:30  	at java.base/java.lang.Thread.run(Thread.java:1474)
+12:25:30  Not sent to the following valid addresses: akshay.kiaq@gmail.com
+12:25:30  SMTPSendFailedException message: 552-5.7.0 This message was blocked because its content presents a potential
+12:25:30  552-5.7.0 security issue. To review our message content and attachment content
+12:25:30  552-5.7.0 guidelines, go to
+12:25:30  552 5.7.0  https://support.google.com/mail/?p=BlockedMessage 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+12:25:30  
+12:25:30  QUIT
+12:25:30  221 2.0.0 closing connection 98e67ed59e1d1-3b44b82e624sm16039560a91.4 - gsmtp
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS
